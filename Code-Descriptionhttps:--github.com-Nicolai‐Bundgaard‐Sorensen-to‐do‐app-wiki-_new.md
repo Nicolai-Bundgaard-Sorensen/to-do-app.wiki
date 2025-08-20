@@ -1,4 +1,3 @@
-> 
 Start
     Åbn Appen
 
@@ -10,5 +9,3 @@ Start
         Gem ny data
         Gå tilbage til "Er der gemt data?"
 Slut
-
-> 
