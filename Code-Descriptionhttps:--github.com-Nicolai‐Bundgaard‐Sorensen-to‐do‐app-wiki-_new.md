@@ -1,4 +1,5 @@
-> Start
+> 
+Start
     Åbn Appen
 
     Hvis der findes gemt data
@@ -8,4 +9,6 @@
         Opret ny fil
         Gem ny data
         Gå tilbage til "Er der gemt data?"
-Slut> 
+Slut
+
+> 
