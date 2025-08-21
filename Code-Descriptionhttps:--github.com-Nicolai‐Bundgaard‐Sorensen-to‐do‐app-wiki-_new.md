@@ -1,4 +1,4 @@
-   Start
+    Start
     Åbn Appen
 
     Hvis der findes gemt data
