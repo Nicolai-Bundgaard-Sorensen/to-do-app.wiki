@@ -1,4 +1,5 @@
-    Start
+# Psudo Kode 
+   Start
     Åbn Appen
 
     Hvis der findes gemt data
