@@ -1,4 +1,3 @@
-# Psudo Kode 
    Start
     Åbn Appen
 
